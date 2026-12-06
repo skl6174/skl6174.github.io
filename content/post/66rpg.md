@@ -17,8 +17,6 @@ tags:
 
 大概从24年开始收集，因为在收集cngal的过程中遇到[这个论坛](https://rpg.blue/)文字游戏大赛的帖子，当时仅仅是为了其中的AVG游戏，去年才开始全面地“搜刮”，截止年底差不多把游戏比赛的作品名录整理了出来，最近完成了对已发现/购买的游戏的拷贝，包括同论坛其他一些零零散散的游戏大概有一百多G，很可惜还是有大量游戏可能已经失传。论坛原名66RPG，后来管理层将网站转型为橙光，而RM游戏的用户则转移至Project1，即现在我收集游戏的论坛，这些事情可以百度查到，这里不再赘述。这份作品名录以大赛主办方公布的游戏名录为准（前几次的大赛可能多一两个），不管参赛者是否提交作品过晚或未通过初审，主办方链接见[checklist](https://skl6174.github.io/post/2026/02/12/游戏checklist/)。下面选中的游戏代表我已有该游戏的资源，不管是在互联网上找到还是在Steam等平台购买。游戏名可能与网站上作品名录的名字有出入，因为很可能当时登记游戏名时就搞错了。
 
-极短篇游戏制作大赛29即将结束，下个月再整理。
-
 - - -
 
 ### 短篇游戏大赛1 2006/6
@@ -2028,33 +2026,33 @@ tags:
 - [x] 【场外】怪谈事件簿 by 605533120
 
 ### 极短篇游戏制作大赛29:一张地图 2026/10
-- [ ] 这 by 神风炽羽
-- [ ] 嘎呜!是怪兽! by 人形半岛体
-- [ ] 灰烬所赴 by 祈A/Sea
-- [ ] 休闲游戏 by hailing
-- [ ] 天冕 by w15044
-- [ ] 雪夜村庄 by ekmomo
-- [ ] 守卫水晶 by 百里_飞柳
-- [ ] 天使目录 by Zoutiloid
-- [ ] 庄园狂想夜 by 怪兽奇侠君
-- [ ] 荒漠之地 by viqsrt
-- [ ] 迷图 by duanyanchujing
-- [ ] 三七木日 by 无头_nohead
-- [ ] Charge Me by 罗羽珩
-- [ ] 去厦门整点薯条 by 辉明
-- [ ] 魔盒 by Bvoid
-- [ ] 丝路商行志 by pantherLEE
-- [ ] 泡沫与禁书库 by yuyering
-- [ ] 退魔不可以DU by newlsp
-- [ ] 森林裡的紅斗篷 by daniel811434
-- [ ] 重言茧 by akidou
-- [ ] 决战游戏城 by plain666
-- [ ] 再见哆啦A梦 by 无忧谷主幻
-- [ ] 鬼屋 by lmsiyke
-- [ ] 三日之内刺杀大小姐 by 红苹仔
-- [ ] 苜蓿的宝藏 by Rabbit_NoTail
-- [ ] 云海驿闻录 by 唐吉童话
-- [ ] 晨曦下的终点 by 凝冰剑斩
-- [ ] 通往世界尽头 by 梦境位面主0v0
-- [ ] 最后的世界调查 by Arfies
-- [ ] 心锁 by hicle
+- [x] 这 by 神风炽羽
+- [x] 嘎呜!是怪兽! by 人形半岛体
+- [x] 灰烬所赴 by 祈A/Sea
+- [x] 休闲游戏 by hailing
+- [x] 天冕 by w15044
+- [x] 雪夜村庄 by ekmomo
+- [x] 守卫水晶 by 百里_飞柳 (2)
+- [x] 天使目录 by Zoutiloid (2)
+- [x] 庄园狂想夜 by 怪兽奇侠君
+- [x] 荒漠之地 by viqsrt
+- [x] 迷图 by duanyanchujing (2)
+- [x] 三七木日 by 无头_nohead (2)
+- [x] Charge Me by 罗羽珩
+- [x] 去厦门整点薯条 by 辉明
+- [x] 魔盒 by Bvoid
+- [x] 丝路商行志 by pantherLEE
+- [x] 泡沫与禁书库 by yuyering
+- [x] 退魔不可以DU by newlsp
+- [x] 森林裡的紅斗篷 by daniel811434
+- [x] 重言茧 by akidou
+- [x] 决战游戏城 by plain666
+- [x] 再见哆啦A梦 by 无忧谷主幻
+- [x] 鬼屋 by lmsiyke
+- [x] 三日之内刺杀大小姐 by 红苹仔
+- [x] 苜蓿的宝藏 by Rabbit_NoTail
+- [x] 云海驿闻录 by 唐吉童话 (2)
+- [x] 晨曦下的终点 by 凝冰剑斩 (2)
+- [x] 通往世界尽头 by 梦境位面主0v0
+- [x] 最后的世界调查 by Arfies (1)
+- [x] 心锁 by hicle

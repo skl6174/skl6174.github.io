@@ -1605,8 +1605,8 @@ tags:
             <td>灵潭社</td>
             <td>2019/10/18</td>
             <td>2019/10/18</td>
-            <td>0</td>
-            <td></td>
+            <td>1</td>
+            <td>轻小说改</td>
         </tr>
         <tr>
             <td>三〇一室无一人</td>
@@ -2357,7 +2357,7 @@ tags:
             <td>V.P. TEAM</td>
             <td>2019/11/23</td>
             <td>2019/11/23</td>
-            <td>0</td>
+            <td>1</td>
             <td></td>
         </tr>
         <tr>
@@ -2613,7 +2613,7 @@ tags:
             <td>Narrator</td>
             <td>2016/8/28</td>
             <td>2017/1/30</td>
-            <td>0</td>
+            <td>1</td>
             <td></td>
         </tr>
         <tr>
